@@ -37,7 +37,6 @@ export default function Footer() {
         <div>
           <h2 className="footer-h">Reach us</h2>
           <ul className="footer-list">
-            <li><a href={`mailto:${SITE.emails.contact}`}><Mail size={15} aria-hidden /> {SITE.emails.contact}</a></li>
             <li><a href={`mailto:${SITE.emails.info}`}><Mail size={15} aria-hidden /> {SITE.emails.info}</a></li>
           </ul>
           <div className="socials">
