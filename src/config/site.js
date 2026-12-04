@@ -26,4 +26,4 @@ export const SITE = {
 // every submission to the address given. The first submission to each
 // address sends a one-time activation email that must be confirmed.
 // To use another service (Formspree, Web3Forms, your own API), change this function.
-export const formEndpoint = (email) => `https://formsubmit.co/ajax/${email}`
+export const formEndpoint = (email) => email === SITE.emails.info ? "https://formspree.io/f/mqpqvykj" : `https://formsubmit.co/ajax/${email}`
